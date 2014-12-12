@@ -40,4 +40,4 @@ public class UserDAO {
                 return entityManager.createNamedQuery("User.getAll", User.class).getResultList();
         }
 
-}    
+    }    
