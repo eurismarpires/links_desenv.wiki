@@ -13,3 +13,6 @@ http://www.hascode.com/2011/02/creating-a-sample-java-ee-6-blog-application-with
 http://blog.eisele.net/2012/03/java-ee-6-galleria-example-part-1.html
 ###
 Código https://bitbucket.org/VineetReynolds/java-ee-6-galleria
+
+## Aplicação CRUD com JSF2 + Hibernate + JPA + Primefaces
+http://www.lucianotulio.com.br/hibernate-primefaces/
