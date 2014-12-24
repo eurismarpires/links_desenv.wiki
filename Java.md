@@ -19,3 +19,6 @@ http://www.lucianotulio.com.br/hibernate-primefaces/
 
 ## HIBERNATE - Persistência Relacional para Java Idiomático (Em português)
 http://docs.jboss.org/hibernate/core/3.6/reference/pt-BR/html_single/#tutorial-firstapp-setup
+
+## Site do PH - Ótimos tutoriais de Java e Frameworks
+http://sitedo.ph/
