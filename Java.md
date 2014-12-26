@@ -22,3 +22,7 @@ http://docs.jboss.org/hibernate/core/3.6/reference/pt-BR/html_single/#tutorial-f
 
 ## Site do PH - Ótimos tutoriais de Java e Frameworks
 http://sitedo.ph/
+
+
+## Rodando Jetty a partir do Maven
+http://infobase.com.br/rodando-jetty-partir-maven-2/
