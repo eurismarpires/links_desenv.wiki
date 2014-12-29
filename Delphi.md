@@ -10,5 +10,7 @@ http://blog.coding4fun.com.br/2014/06/design-pattern-mvc-arquitetura-de-software
 ## MVC (Model-View-Controller) Aplique esse poderoso padrão em suas aplicações cliente/server
 https://drive.google.com/file/d/0B4OeIMCx6EQ1a3VSZGxkLWcyZUk/view?usp=sharing
 
+## MVC SIMPLES E PRÁTICO
+http://alexandregama.org/2011/03/24/mvc-simples-e-pratico-parte-i/
 
 
