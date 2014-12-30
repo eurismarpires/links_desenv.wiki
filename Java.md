@@ -26,3 +26,6 @@ http://sitedo.ph/
 
 ## Rodando Jetty a partir do Maven
 http://infobase.com.br/rodando-jetty-partir-maven-2/
+
+## CRIANDO UMA APLICAÇÃO UTILIZANDO SPRING FRAMEWORK 3, HIBERNATE 4 E JSF 2
+http://wehavescience.com/2012/12/20/criando-uma-aplicacao-utilizando-spring-framework-3-e-hibernate-4-e-jsf-2/
