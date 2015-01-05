@@ -29,3 +29,6 @@ http://infobase.com.br/rodando-jetty-partir-maven-2/
 
 ## CRIANDO UMA APLICAÇÃO UTILIZANDO SPRING FRAMEWORK 3, HIBERNATE 4 E JSF 2
 http://wehavescience.com/2012/12/20/criando-uma-aplicacao-utilizando-spring-framework-3-e-hibernate-4-e-jsf-2/
+
+## JSF 2 – PRIMEFACES – P:GALLERIA – EXEMPLO DE GALERIA DE FOTOS
+https://benignosales.wordpress.com/2011/10/24/jsf-2-primefaces-pgalleria-exemplo-de-galeria-de-fotos/
