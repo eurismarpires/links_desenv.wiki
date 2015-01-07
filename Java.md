@@ -35,3 +35,6 @@ https://benignosales.wordpress.com/2011/10/24/jsf-2-primefaces-pgalleria-exemplo
 
 ## Primefaces Tree, TreeNode & TreeTable Components Example Tutorial
 http://www.journaldev.com/3538/primefaces-tree-treenode-treetable-components-example-tutorial
+
+## Exemplos primefaces
+http://primefaces-rocks.appspot.com/ui/treeAjax.jsf
