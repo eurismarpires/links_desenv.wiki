@@ -32,3 +32,6 @@ http://wehavescience.com/2012/12/20/criando-uma-aplicacao-utilizando-spring-fram
 
 ## JSF 2 – PRIMEFACES – P:GALLERIA – EXEMPLO DE GALERIA DE FOTOS
 https://benignosales.wordpress.com/2011/10/24/jsf-2-primefaces-pgalleria-exemplo-de-galeria-de-fotos/
+
+## Primefaces Tree, TreeNode & TreeTable Components Example Tutorial
+http://www.journaldev.com/3538/primefaces-tree-treenode-treetable-components-example-tutorial
