@@ -38,3 +38,9 @@ http://www.journaldev.com/3538/primefaces-tree-treenode-treetable-components-exa
 
 ## Exemplos primefaces
 http://primefaces-rocks.appspot.com/ui/treeAjax.jsf
+
+## CRUD JSF 2.0 + Hibernate: Parte 2– Utilizando Primefaces
+http://jamacedo.com/2010/06/crud-jsf-2-0-hibernate-exemplo-gerenciando-livros-2/
+
+## JSF 2.0: Componentes PrimeFaces 2.2.1 - Parte 3
+http://javasemcafe.blogspot.com.br/2011/05/jsf-20-componentes-primefaces-221-parte_23.html
