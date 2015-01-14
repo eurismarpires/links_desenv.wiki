@@ -13,4 +13,5 @@ https://drive.google.com/file/d/0B4OeIMCx6EQ1a3VSZGxkLWcyZUk/view?usp=sharing
 ## MVC SIMPLES E PRÁTICO
 http://alexandregama.org/2011/03/24/mvc-simples-e-pratico-parte-i/
 
-
+## RTTI (Run-time Type Information)
+http://edn.embarcadero.com/br/article/41728
