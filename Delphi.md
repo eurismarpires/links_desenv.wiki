@@ -18,3 +18,6 @@ http://edn.embarcadero.com/br/article/41728
 
 ## Componente RX
 http://www.micrel.cz/RxLib/dfiles.htm
+
+## Hash SHA1
+http://www.cityinthesky.co.uk/opensource/dcpcrypt/
