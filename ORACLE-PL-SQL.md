@@ -6,3 +6,6 @@ http://certificacaobd.com.br/2012/07/15/oracle-funcoes-analiticas-parte-1/
 
 #Funções analíticas – Parte 2
 http://certificacaobd.com.br/2012/07/25/oracle-funcoes-analiticas-parte-2/
+
+#JQuery
+https://jqueryui.com/show/
