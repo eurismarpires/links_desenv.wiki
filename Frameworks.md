@@ -6,3 +6,6 @@ https://community.oracle.com/blogs/edburns/2015/06/01/recent-ripple-jsf-extensio
 
 #Material Design Lite
 http://www.tutorialspark.com/Google_MaterialDesignLite_Tutorials/MDL_Material_Design_Lite_Introduction.php
+
+#Ice Faces
+http://icefaces-showcase.icesoft.org/showcase.jsf?grp=ace:ajax
