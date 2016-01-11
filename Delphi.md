@@ -21,3 +21,6 @@ http://www.micrel.cz/RxLib/dfiles.htm
 
 ## Hash SHA1
 http://www.cityinthesky.co.uk/opensource/dcpcrypt/
+
+Como gerar o XML da nota fiscal eletrônica usando o schema pelo Delphi
+https://drive.google.com/drive/folders/0B4OeIMCx6EQ1MGViYmFiOTUtMjExNS00YTA4LWFhM2UtYTZkZmY0NzEzMmY1
