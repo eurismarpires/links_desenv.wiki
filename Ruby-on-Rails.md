@@ -11,3 +11,6 @@ set HTTP_PROXY=http://ip:porta
 * rails server
 * rails generate scaffold appwebexemp nome:string endereco:string
 * rake db:migrate
+
+#Tutorial de Ruby do GURU-SP
+http://guru-sp.github.io/tutorial_ruby/
