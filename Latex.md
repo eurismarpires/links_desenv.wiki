@@ -1,4 +1,4 @@
-#Para resolver o erro ao abrir  o arquivo em PDFno TeXnicCenter
+#Para resolver o erro ao abrir  o arquivo em PDF no TeXnicCenter
 http://tex.stackexchange.com/questions/250472/texniccenter-adobe-reader-dc
 
 Can be solved by proper setting in TeXnicCenter:
