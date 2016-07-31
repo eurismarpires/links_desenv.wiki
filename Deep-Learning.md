@@ -1,2 +1,3 @@
-http://neuralnetworksanddeeplearning.com/chap1.html
-http://www.deeplearningbook.org/
+#http://neuralnetworksanddeeplearning.com/chap1.html
+
+#http://www.deeplearningbook.org/
