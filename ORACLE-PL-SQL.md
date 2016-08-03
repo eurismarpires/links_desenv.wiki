@@ -9,3 +9,9 @@ http://certificacaobd.com.br/2012/07/25/oracle-funcoes-analiticas-parte-2/
 
 #JQuery
 https://jqueryui.com/show/
+
+#Pivot e unpivot (Pivot transforma linhas em colunas e unpivot transforma colunas em linhas)
+http://certificacaobd.com.br/2011/07/11/pivot-e-unpivot/
+http://www.oracle-developer.net/display.php?id=506
+http://www.dba-oracle.com/t_advanced_sql_pivot_unpivot.htm
+
